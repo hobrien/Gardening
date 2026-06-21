@@ -1,26 +1,33 @@
 # Front Garden
 
 - Rododendron bloombux Magenta
-- Spiraea japonica Magic Carpet
 - 5 Festuca glauca Intense Blue
 - 2 Argyranthemum Aramis Peach Eye
 - 6 Gazania Silver Leaved mixed
 - Pennisetum advena Fireworks (RIP)
+- Lavender Arctic Snow
+- Water forget-me-not/Myosotis palustris (mini-pond)
+- Creeping Jenny/Lysimachia nummularia (min-pond)  
 
 # Back Garden
 
 ## East border
 
-- Lupinus Desert Sun
+- Lupinus Desert Sun (hammered by slugs)
+
+## West border
+
+- Spiraea japonica Magic Carpet
 
 ## Under elderflower
 
 - Polemonium Heavenly Habit in pot
 - Fatsia japonica Spiders Web
 
-## Patio
+# Patio
 
 - Rosarinus officinalis Bolham Blue
+- Purple sage/Salvia officinalis Purpurascens
 
 ## Tortoise enclosure
 
@@ -30,3 +37,13 @@
 
 - 3 Euonymus japonicus El Dorado
 - 5 Allium In Orbit
+
+## Pot stand
+
+- Picea glauca Rainbows End
+
+## Pulb pota
+
+- Petunia surfinia sky blue, trailing
+- Bidens ferulifolia
+- Brachyscome blue
