@@ -14,6 +14,7 @@
 ## East border
 
 - Lupinus Desert Sun (hammered by slugs)
+- Dahlia Dark Leaf
 
 ## West border
 
